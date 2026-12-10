@@ -1,0 +1,272 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+    color: #252525;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 520px;
+
+    background: #ffffff;
+
+    padding: 32px;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #252525;
+}
+
+/* Buttons */
+button {
+    border: none;
+    border-radius: 7px;
+
+    padding: 11px 15px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Theme button */
+#themeToggle {
+    background: #eeeeee;
+    color: #333333;
+}
+
+/* Password display */
+.password-section {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 28px;
+}
+
+#passwordOutput {
+    flex: 1;
+    min-width: 0;
+
+    padding: 13px;
+
+    background: #f8f9fa;
+    color: #333333;
+
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+
+    font-size: 14px;
+}
+
+#showPassword,
+#copyPassword {
+    background: #e9edf3;
+    color: #333333;
+}
+
+/* Section headings */
+h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.length-section,
+.options-section,
+.advanced-section,
+.strength-section {
+    margin-bottom: 27px;
+}
+
+/* Length controls */
+#lengthRange {
+    width: 70%;
+    accent-color: #4d75b9;
+    cursor: pointer;
+}
+
+#lengthNumber {
+    width: 65px;
+    padding: 8px;
+
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+
+    background: white;
+    color: #333333;
+
+    margin-left: 10px;
+}
+
+/* Character options */
+.options-section label,
+.advanced-section label {
+    display: block;
+
+    padding: 12px;
+
+    margin-bottom: 8px;
+
+    background: #fafafa;
+
+    border: 1px solid #eeeeee;
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.options-section label:hover,
+.advanced-section label:hover {
+    background: #f3f5f8;
+}
+
+input[type="checkbox"] {
+    accent-color: #4d75b9;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Password strength */
+#strengthText {
+    color: #4d75b9;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Action buttons */
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+#generateButton {
+    flex: 2;
+    background: #4d75b9;
+    color: white;
+}
+
+#resetButton {
+    flex: 1;
+    background: #eeeeee;
+    color: #333333;
+}
+
+/* Notification */
+#notification {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    color: #287c54;
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .password-section {
+        flex-wrap: wrap;
+    }
+
+    #passwordOutput {
+        flex-basis: 100%;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    #lengthRange {
+        width: 65%;
+    }
+}
+
+
+body.dark-mode {
+    background-color: #181818;
+    color: white;
+}
+
+body.dark-mode .container {
+    background-color: #292929;
+    border-color: #444;
+}
+
+body.dark-mode header h1 {
+    color: white;
+}
+
+body.dark-mode #passwordOutput,
+body.dark-mode #lengthNumber {
+    background-color: #383838;
+    color: white;
+    border-color: #555;
+}
+
+body.dark-mode .options-section label,
+body.dark-mode .advanced-section label {
+    background-color: #383838;
+    color: white;
+    border-color: #555;
+}
+
+body.dark-mode #showPassword,
+body.dark-mode #copyPassword,
+body.dark-mode #resetButton,
+body.dark-mode #themeToggle {
+    background-color: #444;
+    color: white;
+}
+
